@@ -232,3 +232,9 @@ footer a:hover{color:var(--navy)}
 .skip-link{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;padding:12px 20px;
   z-index:200;border-radius:0 0 8px 0}
 .skip-link:focus{left:0}
+
+/* Mobile overflow fix (Nov 2026): footer columns and long text (email address) forced the page wider than the viewport at 320-390px; mid-page CTA box was cramped. */
+footer a,footer p{overflow-wrap:anywhere}
+@media(max-width:900px){footer .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:600px){footer .wrap{grid-template-columns:minmax(0,1fr)}.midcta{flex-direction:column;align-items:flex-start}}
+main a,main p,main li{overflow-wrap:anywhere}
