@@ -226,6 +226,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </style>
 
 <style id="service-closing-call-fit">main .service-close{margin:clamp(1.5rem,4vw,3rem) auto;width:min(65rem,calc(100% - 2rem));box-sizing:border-box;padding:clamp(1rem,3vw,1.5rem);background:#eef3f5;color:#1b2e38;border:1px solid #c0ccd1;border-radius:.55rem} main .service-close p{margin:0 0 .8rem} main .service-close a{display:inline-flex;align-items:center;min-block-size:44px;padding:.45rem 1rem;box-sizing:border-box;border-radius:.35rem;font-weight:750;color:white;background:#382537;text-decoration:none}</style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -267,15 +272,17 @@ replacement is the honest answer, and we'll show you the camera footage that pro
 <div class="herocall"><div class="lbl">Call Now</div><div class="num">(610) 672-7601</div><a class="btn gold" href="tel:+16106727601">Call (610) 672-7601</a></div>
 </div></section>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-s1" aria-labelledby="leadsmart-intake-s1-title">
 <h2 id="leadsmart-intake-s1-title">Sewer line repair, replacement and trenchless methods</h2>
 <p>Describe any crack, collapse, belly or damaged joint found on inspection. A cast iron, clay or Orangeburg sewer line can raise different replacement questions. Ask whether a short repair, open excavation, trenchless pipe lining or pipe bursting fits the condition and access. Lining and replacement are not the same job.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+16106727601">Call (610) 672-7601</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <h2>Full Replacement Vs. A Spot Repair</h2>
 <p>If a camera inspection shows damage concentrated in one section, that's a job for

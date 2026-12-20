@@ -226,6 +226,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </style>
 
 <style id="service-closing-call-fit">main .service-close{margin:clamp(1.5rem,4vw,3rem) auto;width:min(65rem,calc(100% - 2rem));box-sizing:border-box;padding:clamp(1rem,3vw,1.5rem);background:#eef3f5;color:#1b2e38;border:1px solid #c0ccd1;border-radius:.55rem} main .service-close p{margin:0 0 .8rem} main .service-close a{display:inline-flex;align-items:center;min-block-size:44px;padding:.45rem 1rem;box-sizing:border-box;border-radius:.35rem;font-weight:750;color:white;background:#382537;text-decoration:none}</style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -267,16 +272,18 @@ issues are diagnosed and fixed the same visit.</p>
 <div class="herocall"><div class="lbl">Call Now</div><div class="num">(610) 672-7601</div><a class="btn gold" href="tel:+16106727601">Call (610) 672-7601</a></div>
 </div></section>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-g0" aria-labelledby="leadsmart-intake-g0-title">
 <h2 id="leadsmart-intake-g0-title">Garbage disposal troubleshooting and removal</h2>
 <p>If the disposal hums, jams, leaks, smells bad or will not turn on, say which symptom came first. Mention if sink water also backs up, since a drain clog can look like a disposal fault. For repair, installation, replacement or removal, describe what is under the sink without reaching into the unit.</p>
 <p>InSinkErator and Moen are examples of disposal brands. Give the brand if the label is visible and tell us whether the sink backs up while the disposal is off. That can help distinguish the disposal from the drain.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Disposal stuck or leaking?</strong><p class="body-dispatch-text">Tell us if it hums, leaks or backs up while the motor is off.</p></div><a class="body-dispatch-call" href="tel:+16106727601">Call (610) 672-7601</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <h2>Humming But Not Spinning? Usually A Jam</h2>
 <p>A disposal that hums but doesn't turn almost always has something jammed against the impeller

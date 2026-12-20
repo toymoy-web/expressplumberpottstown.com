@@ -226,6 +226,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </style>
 
 <style id="service-closing-call-fit">main .service-close{margin:clamp(1.5rem,4vw,3rem) auto;width:min(65rem,calc(100% - 2rem));box-sizing:border-box;padding:clamp(1rem,3vw,1.5rem);background:#eef3f5;color:#1b2e38;border:1px solid #c0ccd1;border-radius:.55rem} main .service-close p{margin:0 0 .8rem} main .service-close a{display:inline-flex;align-items:center;min-block-size:44px;padding:.45rem 1rem;box-sizing:border-box;border-radius:.35rem;font-weight:750;color:white;background:#382537;text-decoration:none}</style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -268,15 +273,17 @@ small.</p>
 <div class="herocall"><div class="lbl">Call Now</div><div class="num">(610) 672-7601</div><a class="btn gold" href="tel:+16106727601">Call (610) 672-7601</a></div>
 </div></section>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-l0" aria-labelledby="leadsmart-intake-l0-title">
 <h2 id="leadsmart-intake-l0-title">Slab leak detection and urgent repair</h2>
 <p>Call about slab leak detection, a known slab leak repair, or an emergency leak that is still spreading. Mention a warm patch underfoot, a sudden high water bill or a growing damp spot. Finding the line and choosing how to repair or reroute it are separate steps.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Suspect a leak under the floor?</strong><p class="body-dispatch-text">Describe the damp spot, warm patch or sound you noticed and when it started.</p></div><a class="body-dispatch-call" href="tel:+16106727601">Call (610) 672-7601</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <h2>Why Slab Leaks Happen</h2>
 <p>Copper supply lines run under a concrete slab can corrode or shift slightly over decades,
