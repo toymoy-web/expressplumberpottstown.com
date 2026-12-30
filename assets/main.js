@@ -6,12 +6,14 @@ document.addEventListener('DOMContentLoaded', function () {
   burger.addEventListener('click', function () {
     var opening = !menu.classList.contains('open');
     menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', opening ? 'true' : 'false');
     document.documentElement.style.overflow = opening ? 'hidden' : '';
   });
   var closeBtn = menu.querySelector('.close');
   if (closeBtn) {
     closeBtn.addEventListener('click', function () {
       menu.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
       document.documentElement.style.overflow = '';
     });
   }
